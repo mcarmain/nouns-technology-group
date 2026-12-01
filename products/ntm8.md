@@ -12,6 +12,8 @@ Existing members can resend a sign-in link from the email confirmation screen. E
 
 [Thanksgiving](https://ntm8.com/thanksgiving) and [Christmas](https://ntm8.com/christmas) portraits have a **View my photos** option for returning visitors. Verify the same email used for the portraits to browse saved results and download unlocked images. The gallery supports returning without uploading another photo.
 
+See the [Christmas card and sharing walkthrough](../docs/christmas-card-and-sharing.md) for the proposed one-card checkout, original-link playback checks, and localized campaign preview examples.
+
 ## Member journey
 
 Select **Start sharing** on the homepage to begin registration. Complete email verification and adult confirmation to reach the media experience. Discovery has a separate profile setup. **Available now** expresses willingness to connect.
