@@ -28,7 +28,7 @@ This walkthrough uses an example card and sample copy. It does not open checkout
 
 An eligible existing Christmas campaign slideshow should continue to open at the **same published URL**. A replacement URL does not verify the original. A revoked share or removed asset stays unavailable.
 
-A successful check opens the original link while signed out on desktop and mobile, plays the intended slides without cropping the subject, shows the complete caption, and follows the localized Christmas button to the creator. The original repair and playback have to be checked separately from any newly generated links.
+A successful check opens the original link while signed out on desktop and mobile, plays the intended slides without cropping the subject, shows the complete caption, and follows the localized Christmas button to the creator. The original Christmas campaign URL was repaired in place. Both slides now have no automatic expiry. A desktop browser rendered the still, played the video, and showed the Christmas creator link. Signed-out requests verified both assets independently. No private share tokens are included here.
 
 ## Check localized Facebook previews
 
@@ -42,13 +42,19 @@ A localized campaign link has two distinct views: the preview that Facebook fetc
 
 The same checks apply to every supported campaign language. A crawler response can verify titles, descriptions, locale tags and images supplied by NTM8. It does not verify Facebook’s cached rendering, what a group post looks like, or whether a post was published.
 
+The live campaign served matching titles, descriptions, locale tags and preview images in all 23 languages on both NTM8 domains. The matching trailers played in a signed-out mobile-sized Chromium test. This is not confirmation of what Meta currently displays.
+
+## Find the creator from YouTube
+
+The [Christmas Short](https://www.youtube.com/shorts/QrPOFjxJryY) is a campaign preview, not a video product. Its public description directs viewers to [the channel profile](https://www.youtube.com/@NTM8Studio). The existing clickable profile link opens the holiday index. The proposed first profile link is [Create your holiday card](https://ntm8.com/christmas?utm_source=youtube&utm_medium=organic_social&utm_campaign=christmas_2026&utm_content=channel_profile); keep the general holiday link as a secondary option. Do not point viewers to standalone checkout until it is enabled and verified.
+
 ## Availability at a glance
 
 | Journey | Status represented here |
 | --- | --- |
 | Christmas portrait gallery | Existing product; follow the live page for current access and pricing. |
 | Standalone paid still card | Proposed customer flow; this walkthrough is not purchase or delivery evidence. |
-| Original published slideshow | Intended repair outcome; verify the exact original link before reporting success. |
-| Localized campaign previews | Crawler metadata, visitor experience and Facebook display are separate checks. |
+| Original published slideshow | Repaired in place; current media, button and no-expiry setting verified. |
+| Localized campaign previews | Crawler metadata and mobile visitor playback verified; in-Facebook display not verified. |
 
 Copyright © 2026 Nouns Technology Group LLC. All rights reserved.
