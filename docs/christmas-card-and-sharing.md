@@ -2,7 +2,7 @@
 
 [Portfolio](../README.md) · [NTM8 product guide](../products/ntm8.md)
 
-This walkthrough uses an example card and sample copy. It does not open checkout, process a photo, send email, or publish to Facebook. The standalone purchase described below is a planned experience, not a claim of current availability. The existing [Christmas portrait gallery](https://ntm8.com/christmas) is separate.
+This walkthrough uses an example card and sample copy. It does not open checkout, process a photo, send email, or publish to Facebook. The standalone purchase flow described below has been implemented behind availability controls in merged application changes reviewed December 8, 2026. This walkthrough is not proof of live checkout or delivery. The existing [Christmas portrait gallery](https://ntm8.com/christmas) is separate.
 
 ## Make and buy one still card
 
@@ -53,7 +53,7 @@ The [Christmas Short](https://www.youtube.com/shorts/QrPOFjxJryY) is a campaign 
 | Journey | Status represented here |
 | --- | --- |
 | Christmas portrait gallery | Existing product; follow the live page for current access and pricing. |
-| Standalone paid still card | Proposed customer flow; this walkthrough is not purchase or delivery evidence. |
+| Standalone paid still card | Implemented behind availability controls; live purchase and delivery are not verified by this walkthrough. |
 | Original published slideshow | Repaired in place; current media, button and no-expiry setting verified. |
 | Localized campaign previews | Crawler metadata and mobile visitor playback verified; in-Facebook display not verified. |
 
