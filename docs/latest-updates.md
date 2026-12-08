@@ -2,6 +2,22 @@
 
 [Portfolio](../README.md) · [Screenshot gallery](gallery.md)
 
+## December 8, 2026 — merged product changes
+
+These updates describe merged application changes. Live availability depends on deployment, account eligibility and service configuration; this review does not certify production acceptance.
+
+### Studio media
+
+Where enabled, Video FX supports one or more available providers, with LTX preferred by default and Kling as an alternative when available. Review the combined Sparks estimate before submitting. Provider cards can show duration-specific benchmark time and reviewed quality when measurements exist; these are not delivery guarantees. Saved media properties can show recorded effect and provider details. See [Studio media](studio-media.md).
+
+### Christmas Card Factory
+
+A standalone still-card purchase flow has been implemented behind availability controls, with language selection carried throughout the guided experience. It is distinct from the Christmas portrait gallery. Checkout, delivery and availability should be verified in the live product. See [Christmas card and sharing](christmas-card-and-sharing.md).
+
+### Setsuko’s Kitchen
+
+Merged mobile layout improvements target visual stability while the storefront loads. No new performance score or production acceptance is claimed here.
+
 ## November 24, 2026
 
 ### Returning to NTM8
