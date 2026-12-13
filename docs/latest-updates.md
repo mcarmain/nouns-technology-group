@@ -2,6 +2,16 @@
 
 [Portfolio](../README.md) · [Screenshot gallery](gallery.md)
 
+## December 13, 2026 — Make and animate a holiday card
+
+Start in the [NTM8 Holiday Card Factory](https://ntm8.com/holiday-card-factory). For a fictional example, imagine a card for a friend named Sam, using a photo you have permission to edit.
+
+1. **Create the portrait.** Choose a holiday look, add your photo, and edit the greeting and signature. For Sam’s card, you could write “Happy holidays, Sam!” and sign it “With love, Jamie.” Follow the email verification step when prompted.
+2. **Open the finished card.** Use the link in your email. Unlock the portrait to download it without the preview watermark. When **Animate this card** is available, review the price shown on the card before confirming.
+3. **Come back when the video is ready.** You can close the page while it processes. The ready email takes you back to your card, where you can select **Play** or download the MP4.
+
+Available looks, animation offers, and prices are shown in Card Factory.
+
 ## December 8, 2026 — merged product changes
 
 These updates describe merged application changes. Live availability depends on deployment, account eligibility and service configuration; this review does not certify production acceptance.
